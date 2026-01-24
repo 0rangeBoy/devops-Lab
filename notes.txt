@@ -1,3 +1,8 @@
 Activity 3 - Core Git Workflow
 
 This section was added to pracitce the Git commit workflow.
+
+
+Activity 3 - Second Commit
+
+This section was added for a second commit
