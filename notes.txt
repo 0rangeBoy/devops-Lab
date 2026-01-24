@@ -1,0 +1,3 @@
+Activity 3 - Core Git Workflow
+
+This section was added to pracitce the Git commit workflow.
