@@ -1,0 +1,12 @@
+# Logs
+*.log
+ 
+# Temporary files
+tmp/
+*.tmp
+ 
+# Secrets
+secrets.txt
+
+# Editor files
+.vscode/
